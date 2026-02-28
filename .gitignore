@@ -1,0 +1,49 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.app
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Docker
+Dockerfile
+docker-compose*.yml
+*.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Others
+*.vsix
+
+# Ignore user secrets file
+secrets.json
+
+# Ignore published app folder in WebApplication project
+WebApplication/bin/
+WebApplication/obj/
+WebApplication/publish/
